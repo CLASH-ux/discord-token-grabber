@@ -27,19 +27,6 @@
 - Compile and run the program
 ```
 
-# Next features
-```
-- Sort old tokens
-- Cross-plateform support
-- User profil picture and banner
-- User ID and Username
-- User phone and email
-- Nitro and 2FA statut
-- Pc name and IP
-- Gift codes
-- Custom webhook color
-```
-
 # Dependencies
 ```
 - Curl is used to send the data to a webhook
